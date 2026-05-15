@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: E8EDF2;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Merriweather', serif;
+}
+
+
+h2{
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 10px 20px;
+    background-color: #346739;
+}
+
+.logo {
+    height: 70px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: flex-end;
+    padding-bottom: 30px;
+    padding-right: 30px;
+    
+}
+
+nav ul li{
+    margin-right: 20px;
+    margin-top: 20px;
+    position: relative;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #313E17;
+
+
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #224114;
+    min-width: 150px;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.dropdown-menu li {
+    display: block;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+
+.dropdown-menu li a:hover {
+    background: #1abc9c;
+}
+
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.jumbotron {
+    background-image: url("../image/alam/cagar.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    
+}
+
+.jumbotron h1 {
+    color: #f9f9f9;
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    padding: 20px;
+}
+
+.intro, .intro-2 {
+    padding: 30px;
+    text-align: justify;
+    background: #79AE6F;
+    color: #1B211A;
+
+    
+}
+
+.intro h2, .intro-2 h2 {
+    margin-bottom: 10px;
+    color: #2C2C2C;
+    text-align: left;
+}
+
+.intro p, .intro-2 p{
+    color: black;
+}
+
+.sumatera,.sulawesi,.jawa,.kalimantan,.papua {
+    margin: 20px;
+}
+
+
+.sumatera h2,.sulawesi h2,.jawa h2,.kalimantan h2, .papua h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card article {
+   border: 1px solid #ccc;
+   padding: 10px;
+   background: #f9f9f9;
+   display: flex;
+   flex-direction: column; 
+}
+
+.card article:hover {
+    transform: translateY(-8px);
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+}
+
+.card article h3 {
+    padding: 15px 15px 5px;
+    color: #2c3e50;
+}
+
+.card article p {
+    padding: 15px 15px 15px;
+}
+
+.card article a {
+    display: block;
+    margin: 0 15px 15px;
+    text-align: center;
+    padding: 10px;
+    background: #79AE6F;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+.card article a {
+    margin-top: auto;
+}
+
+.card article a:hover {
+    background: #346739;
+}
+
+.sumatera p,.sulawesi p,.kalimantan p,.jawa p,.papua p{
+    margin-bottom: 20px;
+}
+
+.about,.konservasi{
+    text-align: justify;
+    
+}
+
+.about {
+    background: #79AE6F;
+    color: #2C2C2C;
+    padding: 20px;
+}
+
+.konservasi aside,.content aside {
+    color: white;
+}
+.konservasi{
+    background-color: #9FCB98;
+
+}
+
+.konservasi h2{
+    color: #2C2C2C;
+}
+.content {
+    display: flex;
+    gap: 20px;
+}
+
+.content p {
+    flex: 7; 
+}
+
+.content aside {
+    flex: 3; 
+    background-color: #628141;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.konservasi{
+    padding: 20px;
+}
+
+.konservasi table{
+    text-align: center;
+    border-radius: 20px;
+}
+
+.content-2 {
+    display: flex;
+    gap: 20px;
+}
+
+.content-2 table {
+    flex: 7; 
+}
+
+.content-2 aside {
+    flex: 3; 
+    background-color: #628141;
+    padding: 10px;
+    border-radius: 20px;
+    height: 500px;
+}
+
+.content-2 aside img{
+    border-radius: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #628141;
+    color: white;
+}
+
+table tr {
+    background-color: #f2f2f2;
+}
+ table img {
+    width: 50px;
+ }
+
+.menu-toggle {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #F2EDC2;
+    color: #2C2C2C;
+    
+}
+
+@media(max-width:768px){
+
+    .jumbotron h1 {
+        font-size: 2.5rem;
+    }
+    .card{
+        grid-template-columns: 1fr;
+    }
+.content,.content-2 {
+        flex-direction: column;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        right: 20px;
+        background-color: #2d6a4f;
+        width: 200px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+        .dropdown-menu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+    }
+    
+}
